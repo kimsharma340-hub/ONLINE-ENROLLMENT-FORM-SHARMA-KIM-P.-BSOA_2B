@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Enrollment Form</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      margin: 20px;
+      /* Vertical gradient background: blue at top fading to white at bottom */
+      background: linear-gradient(to bottom, #0073e6, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .container {
+      display: flex;
+      gap: 30px;
+    }
+    .logo-section img {
+      max-width: 200px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+    .form-section {
+      width: 900px; /* Wider form box */
+      /* Opposite gradient: white at top fading to blue at bottom */
+      background: linear-gradient(to bottom, #ffffff, #0073e6);
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      color: black; /* Default text color for readability */
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .checkbox-group {
+      margin-top: 10px;
+    }
+    .checkbox-group label {
+      font-weight: normal;
+      display: block;
+    }
+    .buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+    button {
+      padding: 12px 25px;
+      margin: 5px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: "Times New Roman", serif;
+    }
+    button[type="submit"] {
+      background-color: #4CAF50;
+      color: white;
+    }
+    button[type="reset"] {
+      background-color: #f44336;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Logo Section -->
+    <div class="logo-section">
+      <img src="ccst-logo.png" alt="Clark College of Science and Technology Logo">
+    </div>
+
+    <!-- Form Section -->
+    <div class="form-section">
+      <h2>College Enrollment Form</h2>
+      <form id="enrollmentForm">
+        <label for="fname">First Name*</label>
+        <input type="text" id="fname" name="fname" required>
+
+        <label for="mname">Middle Name</label>
+        <input type="text" id="mname" name="mname">
+
+        <label for="lname">Last Name*</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <label for="bday">Birthday*</label>
+        <input type="date" id="bday" name="bday" required>
+
+        <label for="birthplace">Birthplace*</label>
+        <input type="text" id="birthplace" name="birthplace" required>
+
+        <label for="age">Age*</label>
+        <input type="number" id="age" name="age" min="1" required>
+
+        <label for="yearLevel">Year Level*</label>
+        <select id="yearLevel" name="yearLevel" required>
+          <option value="">Select Year Level</option>
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+          <option>4th Year</option>
+        </select>
+
+        <label for="course">Course*</label>
+        <select id="course" name="course" required>
+          <option value="">Select Course</option>
+          <option>ACT (Associate in Computer Technology)</option>
+          <option>BSOA (Business Office Administration)</option>
+          <option>ENTREP (Entrepreneurship)</option>
+          <option>HM (Hospitality Management)</option>
+          <option>CT (Computer Technology)</option>
+        </select>
+
+        <label for="citizenship">Citizenship*</label>
+        <input type="text" id="citizenship" name="citizenship" value="Filipino" required>
+
+        <label for="sex">Sex*</label>
+        <select id="sex" name="sex" required>
+          <option value="">Select Sex</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+
+        <label for="civilStatus">Civil Status*</label>
+        <select id="civilStatus" name="civilStatus" required>
+          <option value="">Select Status</option>
+          <option>Single</option>
+          <option>Married</option>
+          <option>Widowed</option>
+        </select>
+
+        <label for="region">Region*</label>
+        <input type="text" id="region" name="region" required>
+
+        <label for="province">Province*</label>
+        <input type="text" id="province" name="province" required>
+
+        <label for="city">City*</label>
+        <input type="text" id="city" name="city" required>
+
+        <label for="barangay">Barangay*</label>
+        <input type="text" id="barangay" name="barangay" required>
+
+        <label for="address">House No./Street*</label>
+        <input type="text" id="address" name="address" required>
+
+        <label for="contact">Contact No.*</label>
+        <input type="tel" id="contact" name="contact" pattern="[0-9]{11}" placeholder="09123456789" required>
+
+        <div class="checkbox-group">
+          <label>Credentials Submitted*</label>
+          <label><input type="checkbox" name="credentials" value="Form-138"> Form-138 (High School Card)</label>
+          <label><input type="checkbox" name="credentials" value="Form-137"> Form-137</label>
+          <label><input type="checkbox" name="credentials" value="Birth Certificate"> Birth Certificate</label>
+          <label><input type="checkbox" name="credentials" value="Good Moral Certificate"> Good Moral Certificate</label>
+          <label><input type="checkbox" name="credentials" value="Certificate of Transfer"> Certificate of Transfer Credentials</label>
+          <label><input type="checkbox" name="credentials" value="Transcript of Records"> Transcript of Records</label>
+          <label><input type="checkbox" name="credentials" value="Summer Permit"> Summer Permit / Permit to Cross Enroll</label>
+          <label><input type="checkbox" name="credentials" value="Picture"> Picture</label>
+          <label><input type="checkbox" name="credentials" value="PSA/NSO"> PSA / NSO</label>
+        </div>
+
+        <div class="buttons">
+          <button type="submit">Submit</button>
+          <button type="reset">Clear</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("enrollmentForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("Form submitted successfully!");
+    });
+  </script>
+</body>
+</html>
